@@ -1,10 +1,10 @@
 ---
-name: diy-aeo
-description: Do-it-yourself AEO (AI search visibility) audit and fix plan. Builds the questions a brand's buyers ask AI, collects answers from ChatGPT, Claude, Gemini, Perplexity and Google AI, scores mentions vs citations vs recommendations, works out why competitors get picked, checks the site, tests coding agents on the docs, writes the fixes and sets up measurement. Free, no API keys. Use when someone asks how they show up in ChatGPT or AI search, why AI recommends their competitors, or wants to do AEO / GEO themselves.
+name: openaeo
+description: OpenAEO, a free AEO (AI search visibility) audit and fix plan. Builds the questions a brand's buyers ask AI, collects answers from ChatGPT, Claude, Gemini, Perplexity and Google AI, scores mentions vs citations vs recommendations, works out why competitors get picked, checks the site, tests coding agents on the docs, writes the fixes and sets up measurement. Free, no API keys. Use when someone asks how they show up in ChatGPT or AI search, why AI recommends their competitors, or wants to do AEO / GEO themselves.
 license: MIT
 ---
 
-# DIY AEO
+# OpenAEO
 
 One honest pass through the whole AEO backlog, done with your agent. No API keys, no paid tools. Your agent does the thinking, checking and writing. You collect the answers from the AI apps by hand, because those apps are what your buyers actually use.
 

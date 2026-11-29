@@ -1,4 +1,4 @@
-# diy-aeo
+# openaeo
 
 A free skill for Claude Code (and other coding agents) that walks you through doing AEO yourself: how your product shows up when buyers ask ChatGPT, Claude, Gemini, Perplexity and Google AI, why competitors get recommended instead, and what to fix.
 
@@ -24,18 +24,18 @@ No API keys, no paid tools, no dashboard. Your agent does the thinking and the c
 ```bash
 git clone https://github.com/wespreadjam/openaeo
 mkdir -p ~/.claude/skills
-cp -r openaeo/skills/diy-aeo ~/.claude/skills/
+cp -r openaeo/skills/openaeo ~/.claude/skills/
 ```
 
-Then open Claude Code in any folder and ask: "run a DIY AEO audit for example.com". Or type `/diy-aeo`.
+Then open Claude Code in any folder and ask: "run an OpenAEO audit for example.com". Or type `/openaeo`.
 
-Other agents: point your agent at `skills/diy-aeo/SKILL.md` and ask it to follow it.
+Other agents: point your agent at `skills/openaeo/SKILL.md` and ask it to follow it.
 
 The helper scripts need Python 3 and nothing else.
 
 ## What it doesn't do
 
-This is one manual pass. It doesn't run hundreds of prompts on a schedule, collect answers from every engine automatically, keep history and charts, or write and open pull requests for the fixes while you sleep. If you want that on autopilot, that's what [Jam](https://www.spreadjam.com/?utm_source=diy-aeo&utm_medium=github) does. At the end of an audit, the skill can set Jam up with your exact prompts and competitors in one link, with a 14-day free trial.
+This is one manual pass. It doesn't run hundreds of prompts on a schedule, collect answers from every engine automatically, keep history and charts, or write and open pull requests for the fixes while you sleep. If you want that on autopilot, that's what [Jam](https://www.spreadjam.com/?utm_source=openaeo&utm_medium=github) does. At the end of an audit, the skill can set Jam up with your exact prompts and competitors in one link, with a 14-day free trial.
 
 ## License
 

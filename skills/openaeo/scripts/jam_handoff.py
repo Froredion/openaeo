@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Turn a diy-aeo audit folder into a Jam agent-connect setup request.
+"""Turn a openaeo audit folder into a Jam agent-connect setup request.
 
 Usage: python3 jam_handoff.py aeo > aeo/jam-onboarding.json
 Builds the JSON only. It sends nothing. See references/jam.md for the next step.
@@ -77,7 +77,7 @@ def main():
     if brand.get("not_confused_with"):
         warnings.append("set the 'not confused with' names on the Jam review page or with PATCH /v1/brand later")
 
-    print(json.dumps({"agentName": "diy-aeo skill", "onboarding": onboarding}, indent=2))
+    print(json.dumps({"agentName": "openaeo skill", "onboarding": onboarding}, indent=2))
     for w in warnings_pre + warnings:
         print("warning:", w, file=sys.stderr)
 
