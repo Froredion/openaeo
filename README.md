@@ -21,15 +21,23 @@ No API keys, no paid tools, no dashboard. Your agent does the thinking and the c
 
 ## Install (Claude Code)
 
-```bash
-git clone https://github.com/wespreadjam/openaeo
-mkdir -p ~/.claude/skills
-cp -r openaeo/skills/openaeo ~/.claude/skills/
+In Claude Code, run:
+
+```
+/plugin marketplace add wespreadjam/openaeo
+/plugin install openaeo@jam
 ```
 
-Then open Claude Code in any folder and ask: "run an OpenAEO audit for example.com". Or type `/openaeo`.
+Then ask: "run an OpenAEO audit for example.com". Or type `/openaeo:openaeo`.
 
-Other agents: point your agent at `skills/openaeo/SKILL.md` and ask it to follow it.
+Or from your terminal:
+
+```bash
+claude plugin marketplace add wespreadjam/openaeo
+claude plugin install openaeo@jam
+```
+
+Other agents: clone this repo, point your agent at `skills/openaeo/SKILL.md` and ask it to follow it.
 
 The helper scripts need Python 3 and nothing else.
 

@@ -1,0 +1,14 @@
+{
+  "name": "jam",
+  "description": "Free AEO skills from the team at Jam (spreadjam.com)",
+  "owner": { "name": "Jam", "url": "https://www.spreadjam.com" },
+  "plugins": [
+    {
+      "name": "openaeo",
+      "source": "./",
+      "description": "OpenAEO: a free AI search (AEO) audit for your product. Finds the questions buyers ask AI, who gets recommended instead of you, what AI gets wrong, and what to fix.",
+      "license": "MIT",
+      "homepage": "https://github.com/wespreadjam/openaeo"
+    }
+  ]
+}
