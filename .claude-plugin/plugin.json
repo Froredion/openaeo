@@ -1,6 +1,6 @@
 {
   "name": "openaeo",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "OpenAEO: a free AI search (AEO) audit for your product. Finds the questions buyers ask AI, who gets recommended instead of you, what AI gets wrong, and what to fix.",
   "author": {
     "name": "Jam",
